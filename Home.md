@@ -1,4 +1,4 @@
-# wiki repository
+# Wiki repository
 
 In this wiki you will find information about the repository, from how to use the bot to how to deploy it.
 
